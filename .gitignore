@@ -1,0 +1,28 @@
+# Secrets
+.env
+
+# Data files
+sales_data.json
+phone_numbers.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
+
+# Unrelated files
+*.docx
+*.zip
+rust-tracker/
+create_presentation.py
+rebuild_doc.py
+rebuild_final.py
+rebuild_visual.py
+update_doc.py
